@@ -27,12 +27,12 @@ Asistentes: Aroa, Nacho, Kiru y Alfonso
 * Se decide trabajar desde el principio con Docker
 
 
-**### Roles asignados:**
+### Roles asignados:
 - Kiru: Scrum Master
 - Nacho: Product Owner
 - Alfonso y Aroa: Team developer
 
-**### Próximos pasos (acciones)**
+### Próximos pasos (acciones)
 * Cada miembro:
 > * Crear su rama de experimentación
 > * Descargar el dataset de Roboflow
