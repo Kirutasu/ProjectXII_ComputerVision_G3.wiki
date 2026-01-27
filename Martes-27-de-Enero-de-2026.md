@@ -20,8 +20,8 @@ Asistentes: Aroa, Nacho, Kiru y Alfonso
 * Se ha creado el repositorio en GitHub
 * Se ha definido la estructura inicial del proyecto
 * Se han configurado convenciones:
-* > código y comentarios en inglés
-* > nombres de ramas y commits en inglés
+> código y comentarios en inglés
+> nombres de ramas y commits en inglés
 
 **4. Infraestructura**
 * Se decide trabajar desde el principio con Docker
