@@ -43,6 +43,12 @@ Paralelamente:
 Preparar la estructura base del proyecto, GitProjects, Wiki para Dailies.
 Crear la carpeta y subida al repositorio de las ISSUE_TEMPLATES.
 
+### Decisiones clave tomadas
+* YOLOv8 será el modelo base
+* Entrenamiento offline en notebooks
+* Docker desde el inicio para el sistema final
+* Aprendizaje paralelo para entender el modelo antes de integrarlo
+
 Impedimentos
 
     Ninguno. El grupo avanza conforme a los tiempos y actividades estipuladas
