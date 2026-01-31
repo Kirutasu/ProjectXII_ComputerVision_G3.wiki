@@ -20,15 +20,16 @@ Asistentes: Aroa, Nacho, Kiru y Alfonso
 Jugamos con distintos parámetros para ver si se consiguen mejores métricas:
 
 COMPARACIÓN: YOLOv8n vs YOLOv11n
-============================================================
 
 Métrica              YOLOv8n      YOLOv11n     Cambio    
-------------------------------------------------------
 mAP@0.50             0.2810       0.7990       +184.3%
 Precision            0.3590       0.7530       +109.8%
 Recall               0.3320       0.6855       +106.5%
 Épocas               50           101         
-------------------------------------------------------
+
+
+***
+
 
 Nos damos hasta el lunes para acordar el modelo que mejores estadísticas nos haya dado.
 
