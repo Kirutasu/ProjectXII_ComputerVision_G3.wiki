@@ -1,4 +1,4 @@
-Daily Scrum – Jueves 28 de Enero de 2026
+Daily Scrum – Jueves 29 de Enero de 2026
 
 Asistentes: Aroa, Nacho, Kiru y Alfonso 
 
