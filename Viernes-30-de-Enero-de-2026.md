@@ -18,7 +18,7 @@ Asistentes: Aroa, Nacho, Kiru y Alfonso
 ### Próximos pasos (acciones)
 
 Jugamos con distintos parámetros para ver si se consiguen mejores métricas:
-============================================================
+
 COMPARACIÓN: YOLOv8n vs YOLOv11n
 ============================================================
 
